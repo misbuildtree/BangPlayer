@@ -4,12 +4,14 @@
 
 **100% 무료 · 가정용·상업용 모두 사용 가능 · 광고 없음 · 정보 수집 없음**
 
+새 버전 확인 때만 GitHub에 접속하며, 설정에서 끌 수 있습니다.
+
 ## 다운로드
 
-오른쪽 **Releases**에서 최신 버전의 `BangPlayer-Setup.zip`을 받으세요.
+오른쪽 **Releases**에서 최신 버전의 `BangPlayer-Setup.exe`를 받으세요.
 
 - 지원: Windows 10 / 11 (64비트)
-- 압축을 풀고 `BangPlayer-Setup-1.0.0.exe`를 실행해 설치합니다.
+- 내려받은 `BangPlayer-Setup.exe`를 실행해 설치합니다.
 - 코드 서명이 없어서 처음 실행할 때 "Windows의 PC 보호" 창이 뜰 수 있습니다. **[추가 정보] → [실행]**을 누르세요.
 
 ## 주요 기능
